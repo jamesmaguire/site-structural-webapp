@@ -149,6 +149,15 @@ function drawFigure(s) {
     const Lx = s.Lfree * Math.cos(radians(s.theta));
     const Ly = s.Lfree * Math.sin(radians(s.theta));
 
+    // Capping beam
+    const cbH = 0.5;
+    const cbW = s.D/1000+0.125;
+    svgElemAppend(svg, 'rect', {
+        class:'concrete',
+        x:xmap(-0.025-s.D/1000), y:ymap(s.NGL),
+        width:sf*cbW, height:sf*cbH
+    });
+
     // Anchor
     svgElemAppend(svg, 'line', {
         class:'planrebar',
@@ -170,15 +179,6 @@ function drawFigure(s) {
         width:sf*socketDia, height:sf*s.D/4/1000,
         transform:`rotate(${90-s.theta}, ${xmap(0)}, ${ymap(s.RLAnchor+socketDia/2)})`
 
-    });
-
-    // Capping beam
-    const cbH = 0.5;
-    const cbW = s.D/1000+0.125;
-    svgElemAppend(svg, 'rect', {
-        class:'concrete',
-        x:xmap(-0.025-s.D/1000), y:ymap(s.NGL),
-        width:sf*cbW, height:sf*cbH
     });
 
 
