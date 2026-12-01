@@ -211,15 +211,6 @@ function drawFigure(s) {
         });
     }
 
-    // Anchors
-    for (let i=0; i<npiles; i++) {
-        svgElemAppend(svg2, 'circle', {
-            class:'planrebar',
-            r:sf*socketDia/2,
-            cx:xmap(-s.spacing/1000*(npiles-1)/2 + i*s.spacing/1000 + s.D/1000/2), cy:ymap(s.RLAnchor)
-        });
-    }
-
     // BEL
     svgElemAppend(svg2, 'line', {
         class:'concrete dashed',
@@ -234,7 +225,14 @@ function drawFigure(s) {
         width:sf*(s.spacing/1000*npiles+s.D/1000), height:sf*cbH
     });
 
-
+    // Anchors
+    for (let i=0; i<npiles; i++) {
+        svgElemAppend(svg2, 'circle', {
+            class:'planrebar',
+            r:sf*socketDia/2,
+            cx:xmap(-s.spacing/1000*(npiles-1)/2 + i*s.spacing/1000 + s.D/1000/2), cy:ymap(s.RLAnchor)
+        });
+    }
 
 }
 
