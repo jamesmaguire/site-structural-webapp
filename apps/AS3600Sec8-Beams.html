@@ -3,7 +3,7 @@
 "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
 <head>
-<!-- 2026-11-13 Fri 21:45 -->
+<!-- 2026-11-17 Tue 15:54 -->
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Beam design</title>
@@ -25,32 +25,32 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents" role="doc-toc">
 <ul>
-<li><a href="#orgac92fa2">Image</a></li>
-<li><a href="#orgcd7b23d">Beam parameters</a></li>
-<li><a href="#org8882df2">Post-tensioning</a></li>
-<li><a href="#orge0f30c4">Material properties</a></li>
-<li><a href="#orgacc542d">Loading</a></li>
-<li><a href="#org8d09226">Bending capacity</a></li>
-<li><a href="#org670054c">Minimum strength</a></li>
-<li><a href="#orgc875358">Shear strength</a></li>
-<li><a href="#orgdfdf9b7">Torsion</a></li>
+<li><a href="#orgcf1d692">Image</a></li>
+<li><a href="#org0d9693a">Beam parameters</a></li>
+<li><a href="#org0402bce">Post-tensioning</a></li>
+<li><a href="#orgc679a77">Material properties</a></li>
+<li><a href="#org92abcfc">Loading</a></li>
+<li><a href="#org64446e4">Bending capacity</a></li>
+<li><a href="#org08c4856">Minimum strength</a></li>
+<li><a href="#org2d4ff73">Shear strength</a></li>
+<li><a href="#orga7ac66a">Torsion</a></li>
 </ul>
 </div>
 </div>
 <p>
 <button id='statusbutton' onclick='updatePage();'>▶ Run analysis</button>
 </p>
-<div id="outline-container-orgac92fa2" class="outline-2">
-<h2 id="orgac92fa2">Image</h2>
-<div class="outline-text-2" id="text-orgac92fa2">
+<div id="outline-container-orgcf1d692" class="outline-2">
+<h2 id="orgcf1d692">Image</h2>
+<div class="outline-text-2" id="text-orgcf1d692">
 <p>
 <div id="beamFigure"></div>
 </p>
 </div>
 </div>
-<div id="outline-container-orgcd7b23d" class="outline-2">
-<h2 id="orgcd7b23d">Beam parameters</h2>
-<div class="outline-text-2" id="text-orgcd7b23d">
+<div id="outline-container-org0d9693a" class="outline-2">
+<h2 id="org0d9693a">Beam parameters</h2>
+<div class="outline-text-2" id="text-org0d9693a">
 <p>
 Beam width <span id="i_B"></span>
 </p>
@@ -96,9 +96,9 @@ Area compression steel <span id="o_Asc"></span>
 </p>
 </div>
 </div>
-<div id="outline-container-org8882df2" class="outline-2">
-<h2 id="org8882df2">Post-tensioning</h2>
-<div class="outline-text-2" id="text-org8882df2">
+<div id="outline-container-org0402bce" class="outline-2">
+<h2 id="org0402bce">Post-tensioning</h2>
+<div class="outline-text-2" id="text-org0402bce">
 <p>
 Number of tendons <span id="i_ntendons"></span>
 </p>
@@ -152,9 +152,9 @@ Tendon stress factor, k<sub>2</sub> <span id="o_k2"></span>
 </p>
 </div>
 </div>
-<div id="outline-container-orge0f30c4" class="outline-2">
-<h2 id="orge0f30c4">Material properties</h2>
-<div class="outline-text-2" id="text-orge0f30c4">
+<div id="outline-container-orgc679a77" class="outline-2">
+<h2 id="orgc679a77">Material properties</h2>
+<div class="outline-text-2" id="text-orgc679a77">
 <p>
 Concrete strength, f'<sub>c</sub> <span id="i_fc"></span>
 </p>
@@ -184,13 +184,17 @@ Steel ult. strain, &epsilon;<sub>su</sub> <span id="o_esu"></span>
 </p>
 
 <p>
+Strand ult. strain, &epsilon;<sub>pu</sub> <span id="o_epu"></span>
+</p>
+
+<p>
 Fitment steel strength, f<sub>sy.f</sub> <span class="inputspan"><input id="i_fsyf" class="right" type="number" value="500" onkeypress="eventHandler(event)" autocomplete="off" onblur="updatePage()"> MPa</span>
 </p>
 </div>
 </div>
-<div id="outline-container-orgacc542d" class="outline-2">
-<h2 id="orgacc542d">Loading</h2>
-<div class="outline-text-2" id="text-orgacc542d">
+<div id="outline-container-org92abcfc" class="outline-2">
+<h2 id="org92abcfc">Loading</h2>
+<div class="outline-text-2" id="text-org92abcfc">
 <p>
 Applied moment, M* <span id="i_Mstar"></span>
 </p>
@@ -204,9 +208,9 @@ Applied torsion, T* <span id="i_Tstar"></span>
 </p>
 </div>
 </div>
-<div id="outline-container-org8d09226" class="outline-2">
-<h2 id="org8d09226">Bending capacity</h2>
-<div class="outline-text-2" id="text-org8d09226">
+<div id="outline-container-org64446e4" class="outline-2">
+<h2 id="org64446e4">Bending capacity</h2>
+<div class="outline-text-2" id="text-org64446e4">
 <p>
 Neutral axis parameter, k<sub>u</sub> <span id="o_ku"></span>
 </p>
@@ -236,9 +240,9 @@ Moment check, M*/&Phi;M<sub>uo</sub> <span id="momentCheck"></span>
 </p>
 </div>
 </div>
-<div id="outline-container-org670054c" class="outline-2">
-<h2 id="org670054c">Minimum strength</h2>
-<div class="outline-text-2" id="text-org670054c">
+<div id="outline-container-org08c4856" class="outline-2">
+<h2 id="org08c4856">Minimum strength</h2>
+<div class="outline-text-2" id="text-org08c4856">
 <p>
 Section modulus, Z <span id="o_Z"></span>
 </p>
@@ -264,9 +268,9 @@ Min strength check, M<sub>uo,min</sub>/M<sub>uo</sub> <span id="momentminCheck">
 </p>
 </div>
 </div>
-<div id="outline-container-orgc875358" class="outline-2">
-<h2 id="orgc875358">Shear strength</h2>
-<div class="outline-text-2" id="text-orgc875358">
+<div id="outline-container-org2d4ff73" class="outline-2">
+<h2 id="org2d4ff73">Shear strength</h2>
+<div class="outline-text-2" id="text-org2d4ff73">
 <p>
 Shear reo legs <span id="i_nlegs"></span>, angle &alpha;<sub>v</sub> <span id="i_alphav"></span>
 </p>
@@ -340,9 +344,9 @@ Web crushing check <span id="webCrushCheck"></span>
 </p>
 </div>
 </div>
-<div id="outline-container-orgdfdf9b7" class="outline-2">
-<h2 id="orgdfdf9b7">Torsion</h2>
-<div class="outline-text-2" id="text-orgdfdf9b7">
+<div id="outline-container-orga7ac66a" class="outline-2">
+<h2 id="orga7ac66a">Torsion</h2>
+<div class="outline-text-2" id="text-orga7ac66a">
 <p>
 Area of cross section, A<sub>cp</sub> <span id="o_Acp"></span>
 </p>
