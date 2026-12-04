@@ -7,17 +7,20 @@
 
 @@html:<div id="filterinput"><input type="text" id="filterInput" onkeyup="indexFilter()" placeholder="Filter"></div>@@
 
-** AS3600 Concrete Structures
+** Concrete slabs
+*** [[file:apps/AS3600Sec8-Beams.org][AS3600 Sec 8 - Concrete Beams]]
+*** [[file:apps/AS3600Sec9-2-IntegrityReo.org][AS3600 Cl 9.2 - Slab Integrity reinforcement]]
+*** [[file:apps/top-reo.org][Top reo]]
+*** [[file:apps/punching-shear.org][Punching shear]]
+*** [[file:apps/slab-design.org][Slab design]]
+*** [[file:apps/concrete-cover.org][Slab cover]]
 *** [[file:apps/AS3600Sec3-Shrinkage.org][AS3600 Cl l3.1.7 - Shrinkage]]
-*** [[file:apps/AS3600Sec8-Beams.org][AS3600 Sec 8 - Beams]]
-*** [[file:apps/AS3600Sec9-2-IntegrityReo.org][AS3600 Cl 9.2 - Integrity reinforcement]]
 
-** AS5100 Bridges
-*** [[file:apps/AS5100-5Sec8-Beams.org][AS5100 Sec 8 - Beams]]
-
-** AS3700 Masonry Structures
-*** [[file:apps/AS3700Sec6-FireResistance.org][AS3700 Sec 6 - Fire reisitance]]
-*** TODO [[file:apps/AS3700Sec8-ReinforcedMasonry.org][AS3700 Sec 8 - Reinforced masonry]]
+** Concrete walls and columns
+*** TODO [[file:apps/rc-columns-rect.org][RC Column (rect)]]
+*** TODO [[file:apps/rc-columns-circle.org][RC Column (circle)]]
+*** TODO [[file:apps/rates-columns.org][Columns steel rates]]
+*** [[file:apps/rc-wall.org][RC Wall]]
 
 ** Foundations and retaining
 *** [[file:apps/retaining-wall.org][Retaining wall]]
@@ -27,26 +30,23 @@
 *** [[file:apps/bored-piles.org][Bored piles]]
 *** [[file:apps/secant-pile-properties.org][Secant pile properties]]
 *** [[file:apps/soldier-pile.org][Soldier pile walls]]
+*** TODO [[file:apps/AS3600Sec7-StrutAndTie.org][AS3600 Sec 7 - Strut and Tie]]
 
-** Reinforced concrete design
-*** TODO [[file:apps/rc-columns-rect.org][RC Column (rect)]]
-*** TODO [[file:apps/rc-columns-circle.org][RC Column (circle)]]
-*** [[file:apps/concrete-cover.org][Concrete cover]]
-*** [[file:apps/rc-wall.org][RC Wall]]
+** Masonry
+*** [[file:apps/AS3700Sec6-FireResistance.org][AS3700 Sec 6 - Masonry Fire reisitance]]
+*** TODO [[file:apps/AS3700Sec8-ReinforcedMasonry.org][AS3700 Sec 8 - Reinforced masonry]]
 
-** Slab design
-*** [[file:apps/top-reo.org][Top reo]]
-*** [[file:apps/punching-shear.org][Punching shear]]
-*** [[file:apps/slab-design.org][Slab design]]
+** Bridges
+*** [[file:apps/AS5100-5Sec8-Beams.org][AS5100 Sec 8 - Beams]]
 
 ** Design action calculators
 *** [[file:apps/load-combinations.org][Load combinations]]
 *** [[file:apps/wind-loading.org][Wind loading]]
 *** [[file:apps/earthquake-loading.org][Earthquake loading]]
 *** [[file:apps/stair-weight.org][Stair weight calculator]]
+*** [[file:apps/rebar-properties.org][Rebar properties]]
 
 ** Structural steel
-*** [[file:apps/rebar-properties.org][Rebar properties]]
 *** [[file:apps/steel-sections.org][Steel sections]]
 *** TODO [[file:apps/steel-capacities.org][Steel capacities]]
 
@@ -54,7 +54,7 @@
 *** TODO [[file:apps/staticsformulas.org][Statics formulas]]
 *** [[file:apps/beam-formulas.org][Beam load formulas]]
 *** [[file:apps/sdof-oscillator.org][SDOF oscillator]]
-*** TODO [[file:apps/rates-columns.org][Columns steel rates]]
+
 * Blog apps
 *** [[file:blog/blast-loading.org][Blast loading of precast panels]]
 
